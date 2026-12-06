@@ -94,7 +94,7 @@ Fork it. The framework lives in plain markdown in `framework/`, so you can chang
 
 The framework was developed by [Alaya Talent](https://alayatalent.com), a conscious recruiting practice, and is explained in the essay [*Deep in One, Dangerous in the Rest*](https://bex0r.substack.com/p/deep-in-one-dangerous-in-the-rest). It draws on Jack Dorsey's November 2026 HBR IdeaCast interview about reorganizing Block around individual contributors, directly responsible individuals and coaches.
 
-If you'd like a human thinking partner for your next move, Alaya Talent offers career-mapping sessions: [booking link].
+If you'd like a human thinking partner for your next move, Alaya Talent offers career-mapping sessions: [book a time with Rebecca](https://bit.ly/meetBex).
 
 ## License
 
