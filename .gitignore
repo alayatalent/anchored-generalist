@@ -1,0 +1,8 @@
+# Your personal career map, story and inputs. Never commit these.
+my-map/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
