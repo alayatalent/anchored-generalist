@@ -42,7 +42,7 @@ You need an AI coding agent that can read and write files in a folder. Any of th
 1. Download or clone the repo:
 
    ```bash
-   git clone https://github.com/[your-account]/anchored-generalist.git
+   git clone https://github.com/alayatalent/anchored-generalist.git
    cd anchored-generalist
    ```
 
@@ -92,7 +92,7 @@ Fork it. The framework lives in plain markdown in `framework/`, so you can chang
 
 ## Where this comes from
 
-The framework was developed by [Alaya Talent](https://alayatalent.com), a conscious recruiting practice, and is explained in the essay *Deep in One, Dangerous in the Rest*: [link to the Substack piece]. It draws on Jack Dorsey's November 2026 HBR IdeaCast interview about reorganizing Block around individual contributors, directly responsible individuals and coaches.
+The framework was developed by [Alaya Talent](https://alayatalent.com), a conscious recruiting practice, and is explained in the essay [*Deep in One, Dangerous in the Rest*](https://bex0r.substack.com/p/deep-in-one-dangerous-in-the-rest). It draws on Jack Dorsey's November 2026 HBR IdeaCast interview about reorganizing Block around individual contributors, directly responsible individuals and coaches.
 
 If you'd like a human thinking partner for your next move, Alaya Talent offers career-mapping sessions: [booking link].
 
